@@ -7,7 +7,7 @@ A production-ready SaaS web application for PDF manipulation, conversion, and ed
 ## ✨ Features
 
 ### PDF Tools
-- **Merge PDF** - Combine multiple PDFs into one
+- **Merge PDF** - Combine multiple PDFs into One
 - **Split PDF** - Extract pages or split into multiple files
 - **Compress PDF** - Reduce PDF file size
 - **Rotate PDF** - Rotate pages 90°, 180°, 270°
